@@ -7,4 +7,5 @@ Then go the the Bookamrks section on your browser and click the one you made.
 A pop-up Will Appear when you Click it where you can control the bot.
 
 
-Credits : Roxy
+Credits to Roxy for main structure,
+edited further by @pilotpear
